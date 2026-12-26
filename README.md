@@ -193,6 +193,15 @@ It coexists cleanly alongside the upstream `grilling` / `grill-me` skill without
 
 ---
 
+## Related Skills
+
+| Skill | Focus | Best For |
+| :--- | :--- | :--- |
+| **`grill-with-levels`** *(this repo)* | **Interrogation depth** — `light` / `standard` / `brutal` tiers | Choosing how deep to walk the design tree (from quick blocker scan to adversarial red-team) |
+| [**`grill-with-bro`**](https://github.com/yintong0625/grill-with-bro) | **Abstraction level** — plain language + load-bearing anchors | Everyday alignment when you want behavior & key fields without code trivia |
+
+---
+
 ## Credits
 
 The core **design-tree + frontier** interview protocol is adapted from Matt Pocock's [`mattpocock/skills`](https://github.com/mattpocock/skills) (`grilling` / `grill-me`).
